@@ -33,6 +33,7 @@ label chapter_1_5:
     n "It’s a good thing they aren’t, because I felt Sharlene’s disgusting stare boring into me, and I wanted it to stop badly."
     show sofia b casual annoyed at loc(-250)
     show sharlene a2 casual bracing at loc(450)
+    with Dissolve(1)
 
     nvl clear
 
@@ -40,44 +41,32 @@ label chapter_1_5:
 
     n "I smack her head and count every smack, because 6 smacks means that she’ll stop. "
     show sharlene with vpunch
-    show sharlene a2 casual sad with hpunch
     extend "One. "
     show sharlene with vpunch
-    show sharlene a2 casual sad with hpunch
     extend "Two. "
     show sharlene with vpunch
-    show sharlene a2 casual sad with hpunch
     extend "Three. "
     show sharlene with vpunch
-    show sharlene a2 casual sad with hpunch
     extend  "Four. "
     show sharlene with vpunch
-    show sharlene a2 casual sad with hpunch
     extend "Five. "
     show sharlene with vpunch
-    show sharlene a2 casual sad with hpunch
     extend "Six. "
     show sharlene with vpunch
-    show sharlene a2 casual sad with hpunch
     extend "Seven. "
     extend "I went over 6. I went over 6. I have to do it again, so I pause briefly, then I hit again. \n"
     show sofia b casual pissed
     with Dissolve(2)
     with Pause(3)
     show sharlene with vpunch
-    show sharlene a2 casual sad with hpunch
     extend "One. "
     show sharlene with vpunch
-    show sharlene a2 casual sad with hpunch
     extend "Two. "
     show sharlene with vpunch
-    show sharlene a2 casual sad with hpunch
     extend "Three. "
     show sharlene with vpunch
-    show sharlene a2 casual sad with hpunch
     extend "Four. "
     show sharlene with vpunch
-    show sharlene a2 casual sad with hpunch
     extend "I stopped."
     show sofia b casual shock with Dissolve(2)
     extend " I hesitated because I saw the red swell up in her face again, and I saw her staring at me listlessly like some sort of dead fish. I heard people clamoring around me, but I needed to get it correct.\n"
@@ -88,34 +77,28 @@ label chapter_1_5:
     with Pause(1)
     show sofia b casual rage with Dissolve(2)
     show sharlene with vpunch
-    show sharlene a2 casual sad with hpunch
     show image Solid("#ff0000"):
         alpha 0.10
 
     n "One. "
     show sharlene with vpunch
-    show sharlene a2 casual sad with hpunch
     show image Solid("#ff0000"):
         alpha 0.20
     extend "Two. "
     show sharlene with vpunch
-    show sharlene a2 casual sad with hpunch
     show image Solid("#ff0000"):
         alpha 0.30
     extend "Three. "
     show sharlene with vpunch
-    show sharlene a2 casual sad with hpunch
     show image Solid("#ff0000"):
         alpha 0.40
     extend "Four. {w=3}"
     extend "I stop briefly,{w=.5} but continue.\n"
     show sharlene with vpunch
-    show sharlene a2 casual sad with hpunch
     show image Solid("#ff0000"):
         alpha 0.50
     extend "Five. "
     show sharlene with vpunch
-    show sharlene a2 casual sad with hpunch
     show image Solid("#ff0000"):
         alpha 0.60
     extend "Six. "
@@ -132,7 +115,7 @@ label chapter_1_5:
     with hpunch
     extend "then realized the voice is coming out of my own throat, because I felt something writhing on my hands."
     show sofia b casual tweak with Dissolve(3)
-    n "I don’t want to be here. {w=0.4}I don’t want to be here! {w=0.4}I don’t want to be here! {w=0.4}I don’t want to be here!{w=.4}{nw}"
+    n "I don’t want to be here. {w=0.4}I don’t want to be here! {w=0.4}I don’t want to be here! {w=0.4}I don’t want to be here!"
     show layer master at fx_wave_hit(1.0, 0.45, 0.08, 0.5, 2.5)
     with Dissolve(3)
     n "Somebody’s hand is brusquely grabbing my arm! {w=0.3}I don’t want to be here! {w=0.2}I don’t want to be here!" 

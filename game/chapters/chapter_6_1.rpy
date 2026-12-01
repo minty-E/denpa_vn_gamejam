@@ -3,7 +3,7 @@ label chapter_6_1:
     scene bg HALLWAY
     with Dissolve(3)
 
-
+    play music "assets/audio/jizzdrums_10.mp3" fadein 5 loop
 
     so "Ugh..."
 
@@ -11,9 +11,12 @@ label chapter_6_1:
 
     so "We're back to the days being a pain in the ass..."
 
-    no "Everyone down the hallway was staring straight at me. I knew it was because of the recognition incident but I was hoping they had short-term memory and forgot all about it. Guess these bastards have a talent for remembering things. Really, everyone's so bored that all they do is remember inane things to gossip about."
+    show sofia b nowform pissed with Dissolve(.75)
 
-    show sofia b nowform frown with easeinright
+    no "Everyone down the hallway was staring straight at me. I knew it was because of the recognition incident but I was hoping they had short-term memory and forgot all about it. Guess these bastards have a talent for remembering things."
+    no "Really, everyone's so bored that all they do is remember inane things to gossip about."
+
+    show sofia b nowform annoyed with easeinright
 
     so "What are {i}you{/i} looking at?"
 
@@ -29,22 +32,23 @@ label chapter_6_1:
 
     scmb "{i}Sofia has the curse of the siokoy!!"
 
-    show sofia b nowform shock with Dissolve(2)
+    show sofia b nowform pathetic with Dissolve(2)
 
     so "...?"
 
-    no "A girl yelled really loud and hid behind her other girl friend. I scoffed. The boys couldn't help but burst into laughter at my display. Even though my intimidation tactics should've worked like they always have, they utterly failed.{w}"
+    no "A girl yelled really loud and hid behind her other girl friend. I scoffed. The boys couldn't help but burst into laughter at my display. "
 
     hide classB
     hide classA
-    show sofia b nowform clfrown
+    show sofia b nowform pissed
     with Dissolve(1)
 
-    extend " Whatever. I would heed them no mind."
-    no "I tried making my anger more ever-present through the force of my steps, my doll shoes clacking loudly against the hallway.{w}"
+    no "Even though my intimidation tactics should've worked like they always have, they utterly failed. {w=1}Whatever.{w=.5} I would heed them no mind."
+    no "I tried making my anger more ever-present through the force of my steps, my doll shoes clacking loudly against the hallway. "
 
     show sofia a nowform disgust at loc(200) with easeinright 
 
-    extend " Engaging with anyone in this school was a waste of time. Even Sharlene knew that, but she wasn't smart enough to stop herself from reacting to people's bullying."
+    extend " Engaging with anyone in this school was a waste of time."
+    no "Even Sharlene knew that, but she wasn't smart enough to stop herself from reacting to people's bullying."
 
     return

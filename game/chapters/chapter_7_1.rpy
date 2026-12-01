@@ -4,6 +4,8 @@ label chapter_7_1:
     scene bg BATHROOM
     with Dissolve(3)
 
+    nvl clear
+
     n "A childhood memory rose up slowly. When we were already 12, in-between Pomorimo Online sessions, Sharlene would always want me to come over to her house. When I got there it always felt a bit lowly. Her room was littered with all sorts of assorted garbage. Bits and pieces of anime merchandise that she wouldn’t bother to clean up, empty corn chip bags that she forgot about. At the time I didn’t think much of it, considering I wasn’t that ill-mannered of a child, but thinking back on it makes my stomach twist. It’s not a mystery figuring out why everybody at this damn school treats her the way they do. She’s an animal. She lives like one, she breathes like one, and she even {i}proclaims{/i} to be one."
 
     nvl clear
@@ -14,7 +16,7 @@ label chapter_7_1:
 
     nvl clear
     show sharlene a1 now_uniform scared with vpunch
-    n "I stomp at her ankle as she tries to reach for the thing.{w} "
+    n "I stomp at her ankle as she tries to reach for the thing. "
     show sharlene a2 now_uniform bracing at loc(50, 300, zom=1.5) with hpunch
     extend "She yelps and tries to grab at my foot, but I kick her other hand back."
     show sharlene a2 now_uniform bracing with hpunch
@@ -39,37 +41,37 @@ label chapter_7_1:
 
     nvl clear
     show CG BATHROOM with hpunch
-    n "One.{w} "
+    n "One. "
     show CG BATHROOM with hpunch
-    extend  "Two.{w} "
+    extend  "Two. "
     show CG BATHROOM with hpunch
     extend "I test a few kicks at the thing on the floor."
 
-    n "She doesn’t even tell me to stop. Her pathetic hands keep clawing for the notebook. I kick it away, far under a bathroom stall. I see her make a grimace and it’s there I’m relieved she finally understands the gravity of the situation. All she can do is pathetically shield her face with her two lanky arms."
+    n "She doesn’t even tell me to stop. Her pathetic hands keep clawing for the notebook. I kick it away, far under a bathroom stall. I see her make a grimace and it’s there I’m relieved she finally understands the gravity of the situation. All she can do is pathetically shield her face with her two lanky arms. "
     show CG BATHROOM with hpunch
-    extend "I kick at her again.{w=.5} She chokes out a small yelp, but her grimace fades. She stares off to the side. I catch myself clicking my tongue in disgust[md]{w=1}because she’s attempting to tap out again.{w}"
+    extend "I kick at her again.{w=.5} She chokes out a small yelp, but her grimace fades. She stares off to the side. I catch myself clicking my tongue in disgust[md]{w=1}because she’s attempting to tap out again. "
     show CG BATHROOM with hpunch
-    extend " I remind her with another swing of my foot and she barely reacts, only vaguely choking.{w=.5} I’m already tired of her.{w=.5} I’m tired of her useless existence,{w=.5} her useless games,{w=.5} her useless clamoring,{w=.5} her useless breaths."
+    extend "I remind her with another swing of my foot and she barely reacts, only vaguely choking.{w=.5} I’m already tired of her.{w=.5} I’m tired of her useless existence,{w=.5} her useless games,{w=.5} her useless clamoring,{w=.5} her useless breaths. "
     show CG BATHROOM with hpunch
-    n "One.{w}"
+    n "One. "
     show CG BATHROOM with hpunch
-    extend " Two.{w}" 
-    show CG BATHROOM with hpunch
-    with Pause(.15)
+    extend " Two. " 
     show CG BATHROOM with hpunch
     with Pause(.15)
     show CG BATHROOM with hpunch
     with Pause(.15)
-    extend " Three.{w=.25} Four. {w=.25}Five. {w=.5}Each one is stronger than the last.{w=.5} She tries to grab at my foot again but it’s easy to shake off,{w=.25} considering how weak-willed she is right now."
+    show CG BATHROOM with hpunch
+    with Pause(.15)
+    extend "Three.{w=.25} Four. {w=.25}Five. {w=.5}Each one is stronger than the last.{w=.5} She tries to grab at my foot again but it’s easy to shake off,{w=.25} considering how weak-willed she is right now."
 
     nvl clear
     hide CG BATHROOM
     show image Solid("#000000b8")
-    show sharlene b now_uniform b_fosmile at loc(100, 400, zom=1.5)
+    show sharlene b now_uniform b_fosmile at loc(100, 350, zom=1.5)
     with Dissolve(2)
 
-    n "Sharlene tries to crawl off into a stall,{w=.5} maybe to prevent me from damaging her already broken frame even further.{w} She crawls towards the stall where her tattered notebook resides.{w=.5} I’m assuming it’s already soaked in leaking toilet water.{w=1} I’m assuming she’s going to take it and hug it anyway,{w=.5} leafing through the pages like it’s the only thing she knows how to do.{w}"
-    show sharlene b now_uniform b_fosmile at loc(-100, 1000, zom=2.4) with Dissolve(3)
+    n "Sharlene tries to crawl off into a stall,{w=.5} maybe to prevent me from damaging her already broken frame even further.{w} She crawls towards the stall where her tattered notebook resides.{w=.5} I’m assuming it’s already soaked in leaking toilet water.{w=1} I’m assuming she’s going to take it and hug it anyway,{w=.5} leafing through the pages like it’s the only thing she knows how to do. "
+    show sharlene b now_uniform b_fosmile at loc(-100, 900, zom=2.4) with Dissolve(3)
     extend "I pull on her uniform by the front.{w=.5} I want her to look at me directly.{w=.5} Her eyes don’t even shift to me when I do it. They’re focused entirely on the notebook."
 
     son "If not a {i}siokoy{/i}, you have the brain of a dog, I swear…"
@@ -87,7 +89,7 @@ label chapter_7_1:
     show sharlene b now_uniform b_tweak with Dissolve(1.5)
     with Pause(.5)
     show sharlene b now_uniform b_tweak at thrash:
-        ypos 800
+        ypos 790
         
 
     n "She thrashes around in my grip. She screams. Screams and screams and screams. She tries to bite down on my hand and it almost fucking hurts, but it makes me grip her uniform louder. She tries to push and smack me away from her face. It’s like she’s possessed. I keep her gripped and I could almost strangle her right now, but I don’t."
@@ -111,11 +113,11 @@ label chapter_7_1:
 
     nvl clear
     show CG BULLY with hpunch
-    n "My foot crushes the sides of her tattered face.{w=.5} It’s scarred with dots, acne, and old bruising.{w=.5} There’s faint streaks of red, obviously made with nails, and my shoe was planted firmly on every single one of those imperfections.{w=.75} I hoped that I could crush them out of her and do her a favor by making her face spotless.{w} She cried out but she found it difficult to verbalize with a shoe in the way,{w=.5} and it only came out as strained,{w=.25} weak{w=.25} cries.{w}"
+    n "My foot crushes the sides of her tattered face.{w=.5} It’s scarred with dots, acne, and old bruising.{w=.5} There’s faint streaks of red, obviously made with nails, and my shoe was planted firmly on every single one of those imperfections.{w=.75} I hoped that I could crush them out of her and do her a favor by making her face spotless.{w} She cried out but she found it difficult to verbalize with a shoe in the way,{w=.5} and it only came out as strained,{w=.25} weak{w=.25} cries. "
     show CG BULLY with hpunch
-    extend "I stomp.{w}"
+    extend "I stomp. "
     show CG BULLY with hpunch
-    extend " I stomp. {w}"
+    extend "I stomp. "
     show CG BULLY with hpunch
     with Pause(.25)
     show CG BULLY with hpunch
@@ -167,6 +169,8 @@ label chapter_7_1:
 
     nvl clear
 
+    $renpy.pause(3)
+
     show sofia b nowform frown at loc(-400) with Dissolve(2)
 
     son "You understand, right?"
@@ -175,7 +179,7 @@ label chapter_7_1:
 
     son "You’re going to thank me."
 
-    show sharlene b now_uniform b_silook at loc(400)
+    show sharlene b now_uniform b_silook at loc(400) with Dissolve(2)
 
     shn "......"
 
@@ -183,7 +187,7 @@ label chapter_7_1:
 
     nvl clear
 
-    n "Sharlene rubs at the bruises and winces hard when she does.{w} "
+    n "Sharlene rubs at the bruises and winces hard when she does. "
     show sharlene b now_uniform b_clfrown
     extend " I don’t know why she does it.{w=.5} She talks and I see she still has a full set of teeth.{w=1} It’s a miracle she even does.{w} I see her eyes drift to where the notebook was,{w=.5} and {i}still{/i},{w=.5} she picks it up.{w=1} I don’t even know how much of that puddle was water and how much was piss."
 
@@ -222,4 +226,4 @@ label chapter_7_1:
 
     $ persistent.mm=2
 
-    return
+    $renpy.full_restart(fade)

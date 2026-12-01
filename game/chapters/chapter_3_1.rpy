@@ -3,6 +3,8 @@ label chapter_3_1:
     scene bg JP RESTAURANT
     with Dissolve(2)
 
+    play music "assets/audio/atapamb no ocean.mp3" fadein 5 loop
+
     nvl clear
 
     n "I tried poking at my plate full of fresh sashimi."

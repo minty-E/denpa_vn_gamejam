@@ -157,6 +157,7 @@ define config.save_directory = "denpa_vn_gamejam-1790798914"
 ## The icon displayed on the taskbar or dock.
 
 define config.window_icon = "gui/window_icon.png"
+define config.window_auto_hide = [ "scene", "call screen", "menu" ]
 
 
 ## Build configuration #########################################################

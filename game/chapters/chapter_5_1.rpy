@@ -30,11 +30,11 @@ label chapter_5_1:
 
     shn "This looks even worse than my drawings from last year... Ahahaha."
 
-    n "I instinctively put my thumb on the crayon of Sofia's face"
+    n "I instinctively put my thumb on the crayon of Sofia's face "
 
     show CG_sketch_2 with Dissolve(1)
 
-    extend " and it smudged.{w=1} I was trying to give her a bit of a pet on the head y'know, but I realized that just ruined the pure page. Whatever childhood purity it had was gone, so I wanted to stop staring at it any longer. I flipped through all of my notebook pages one last time trying to get a glimpse of what it was I was looking for, and all I got were other half-finished drawings of shokoichan. Some of her trying to pose cutely, others with her head brutally cut off―I dunno and don't remember who drew those, but I kinda let them exist in the little crevices between my notebook."
+    extend "and it smudged.{w=1} I was trying to give her a bit of a pet on the head y'know, but I realized that just ruined the pure page. Whatever childhood purity it had was gone, so I wanted to stop staring at it any longer. I flipped through all of my notebook pages one last time trying to get a glimpse of what it was I was looking for, and all I got were other half-finished drawings of shokoichan. Some of her trying to pose cutely, others with her head brutally cut off―I dunno and don't remember who drew those, but I kinda let them exist in the little crevices between my notebook."
     
     nvl clear
     
@@ -51,13 +51,13 @@ label chapter_5_1:
 
     nvl clear
 
-    n "I swear the more I stood in the comfort room the more I could smell faint sewage, maybe shit and piss."
+    n "I swear the more I stood in the comfort room the more I could smell faint sewage, maybe shit and piss. "
 
     show sharlene a1 shade now_uniform smile
 
-    extend " Man, if only I saw the last girl that was in here. I could probably make some shitty rumors about her and have her see how it feels, haha. "
+    extend "Man, if only I saw the last girl that was in here. I could probably make some shitty rumors about her and have her see how it feels, haha. "
     show sharlene a1 now_uniform disgusted
-    extend "That's disgusting, that people can just live like that. Spreading rumors and having bad sanitary habits."
+    extend "That's disgusting, that people can just live like that. Spreading rumors and having bad sanitary habits. "
     show sharlene a1 now_uniform sad with Dissolve(1)
     extend "I finished drawing shokoichan, and that was now the pictogram for the curse that was gonna befall this entire shitty, shitty school, and then the siokoy's gonna come and eat up everyone's dreams."
 
@@ -84,11 +84,9 @@ label chapter_5_1:
 
     n "Even though that should've been a happy thing to think, I couldn't really feel happy about it at all."
 
-    nvl clear
-
     stop music fadeout 3
 
-    scene black with Dissolve(3)
-    with Pause(1.5)
+    show black with Dissolve(1.5)
+    with Pause(1.0)
 
     return

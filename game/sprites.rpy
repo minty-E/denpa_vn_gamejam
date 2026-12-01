@@ -54,6 +54,7 @@ transform hit_loop:
 
 
 define log_in = ComposeTransition(CropMove(1, "wipeup"), before=Pixellate(.25, 3), after=Dissolve(.75))
+define log_out = ComposeTransition(CropMove(1, "wipedown"), after=Pixellate(.25, 3), before=Dissolve(.75))
 
 
 # OVERWORLD

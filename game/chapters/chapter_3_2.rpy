@@ -41,7 +41,7 @@ label chapter_3_2:
 
     no "Someone taught her that eye contact was important and she always makes a point to remind me. Her eyes are squinting away."
 
-    show sharlene b b_complain with easeinright
+    show sharlene b b_complain with dissolve
     sh "But Sofia wastes her time playing games with me..."
     show sharlene b b_complain at loc(200)
     show sofia b casual smile at loc(-500)
@@ -66,7 +66,7 @@ label chapter_3_2:
     show sharlene b_complain with dissolve
     sh "You―"
 
-    no "I saw Sharlene doing that habit where she'd chew on the inside of her mouth. It always made her look like a bloated fish of sorts."
+    no "I saw Sharlene doing that habit where she'd chew on the inside of her mouth. It always made her look like a bloated fish of sorts.{nw}"
     hide sharlene with moveoutleft
     extend " She sinks away from the conversation and springs up abruptly from her seat. None of the adults react. They're used to her stupid outbursts."
 
