@@ -18,8 +18,20 @@ transform mmo_loc(posx=0, posy=160, zom=0.35):
     yoffset posy
     zoom zom
 
+transform mmo_lock(posx=0, posy=200, zom=0.35):
+    xoffset posx
+    yoffset posy
+    zoom zom
+
+transform sprite_pos_Fix:
+    xoffset -151
+
 transform mmo_fix:
     xoffset 170
+
+transform sprite_sof:
+    xoffset -100
+    yoffset 300
 
 transform thrash(rate=0.090):
     linear rate xoffset 2 yoffset -6
@@ -211,8 +223,9 @@ layeredimage sharlene:
 ######## CLASSMATES
 
 layeredimage classA:
-    always:
-        "assets/sprites/CLASSMATE_A/CLASSMATE A BASE.png"
+    group outfit:
+        attribute casual "assets/sprites/CLASSMATE_A/CLASSMATE A BASE CASUAL.png" at sprite_pos_Fix
+        attribute uniform default "assets/sprites/CLASSMATE_A/CLASSMATE A BASE.png"
     group expression auto:
         attribute frown:
             "assets/sprites/CLASSMATE_A/CLASSMATE A FROWN.png"
@@ -222,8 +235,9 @@ layeredimage classA:
             "assets/sprites/CLASSMATE_A/CLASSMATE A SHOCKED.png"
 
 layeredimage classB:
-    always:
-        "assets/sprites/CLASSMATE_B/CLASSMATE B BASE.png"
+    group outfit:
+        attribute casual "assets/sprites/CLASSMATE_B/CLASSMATE B BASE CASUAL.png"
+        attribute uniform default "assets/sprites/CLASSMATE_B/CLASSMATE B BASE.png"
     group expression auto:
         attribute mad:
             "assets/sprites/CLASSMATE_B/CLASSMATE B MAD.png"
@@ -265,6 +279,10 @@ layeredimage sofia:
         attribute thenform:
             "assets/sprites/SOFIA/POSE B/OUTFIT/SOFIA THEN UNIFORM B.png"
             when b
+    group effect auto:
+        attribute shadow:
+            "assets/sprites/SOFIA/POSE A/EXPRESSION/SOFIA FACE SHADOW A.png"
+            when a
     group expression auto:
         attribute tlsmile1:
             "assets/sprites/SOFIA/POSE A/EXPRESSION/SOFIA CLOSED MOUTH SMILE 1 A.png"
@@ -295,9 +313,6 @@ layeredimage sofia:
             when a
         attribute rage:
             "assets/sprites/SOFIA/POSE A/EXPRESSION/SOFIA ENRAGED A.png"
-            when a
-        attribute shadow:
-            "assets/sprites/SOFIA/POSE A/EXPRESSION/SOFIA FACE SHADOW A.png"
             when a
         attribute mad:
             "assets/sprites/SOFIA/POSE A/EXPRESSION/SOFIA MAD A.png"
@@ -335,7 +350,7 @@ layeredimage sofia:
             "assets/sprites/SOFIA/POSE B/EXPRESSION/SOFIA SCOFF B.png"
             when b
         attribute opsmile:
-            "assets/sprites/SOFIA/POSE B/EXPRESSION/SOFIA OPEN MOUTH SMILE B.png" at sprite_fix_s
+            "assets/sprites/SOFIA/POSE B/EXPRESSION/SOFIA OPEN MOUTH SMILE B.png"
             when b
         attribute sismile:
             "assets/sprites/SOFIA/POSE B/EXPRESSION/SOFIA SIDE SMILE B.png"
@@ -369,8 +384,10 @@ layeredimage sofia:
             when b
         attribute pissed:
             "assets/sprites/SOFIA/POSE B/EXPRESSION/SOFIA PISSED B.png"
+            when b
         attribute annoyed:
             "assets/sprites/SOFIA/POSE B/EXPRESSION/SOFIA ANNOYED B.png"
+            when b
         
 
 ##### PARENTS
@@ -446,6 +463,9 @@ layeredimage shokoi:
 layeredimage sofmg:
     always:
         "assets/sprites/SOFMG/MMO-SOFIA_BASE-DITHERED.png"
+    group fx0:
+        attribute shade:
+            "assets/sprites/SOFMG/FX/SHADOW.png"
     group expression auto:
         attribute awko:
             "assets/sprites/SOFMG/EXPRESSION/AWKWARD.png"
@@ -484,8 +504,6 @@ layeredimage sofmg:
             "assets/sprites/SOFMG/FX/MAD.png"
         attribute dark:
             "assets/sprites/SOFMG/FX/NO-EYE-SHINE.png"
-        attribute shade:
-            "assets/sprites/SOFMG/FX/SHADOW.png"
         attribute sweat:
             'assets/sprites/SOFMG/FX/SWEAT.png'
 

@@ -1,4 +1,5 @@
 label chapter_6_3:
+    play music "assets/audio/droneslop.mp3" fadein 5 loop
     scene bg HALLWAY
     with CropMove(0.5, "wiperight")
 

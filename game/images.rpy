@@ -27,6 +27,12 @@ image CG_sketch_1 = "assets/cgs/CG_SOFIASKETCH1.png"
 image CG_sketch_2 = "assets/cgs/CG_SOFIASKETCH2.png"
 image CG BATHROOM = "assets/cgs/CG_bathroom.png"
 image CG BULLY = "assets/cgs/CG_BULLY 2_F.png"
+image CG SOFIA = Movie(play="assets/cgs/sofia.webm", loop=True)
+image cg CRT1 = "assets/cgs/CG_KIDSEQ_1B.png"
+image cg CRT2 = 'assets/cgs/CG_KIDSEQ_1C.png'
+image cg CRT3 = 'assets/cgs/cg_CRT.png'
+image CG KIDS = 'assets/cgs/CG_KIDS_RECISION.png'
+image CG KIDSEQ = Movie(play='assets/cgs/CG_KIDSEQ_3.webm', loop=True)
 
 ########### LOADING SCREENS
 image LS = DynamicImage("assets/bg/LOADING SCREENS/LOADING SCREEN [lsn].png")

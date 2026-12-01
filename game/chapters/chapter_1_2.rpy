@@ -10,7 +10,7 @@ label chapter_1_2:
     with easeinright
 
     $renpy.transition(dissolve, layer="screen", always=True)
-    sh "So, first honors, huh? You really know how to persevere-{w=.25}{nw}"
+    sh "So, first honors, huh? You really know how to perseve{w=.25}{nw}"
     show sofia b casual frown
     with vpunch
     so "Don't even start with me, Shokoy."

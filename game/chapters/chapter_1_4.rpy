@@ -1,4 +1,5 @@
 label chapter_1_4:
+    play music "assets/audio/signal pelting.mp3" loop fadein 5
     nvl clear
 
     show sofia a casual disgust
@@ -24,7 +25,7 @@ label chapter_1_4:
 
     show sharlene casual smile
     with Dissolve(.5)
-    sh "Yeah! There’s none! You get it. ‘Coz you’re smart[md]{w=.25}{nw}"
+    sh "Yeah! There’s none! You get it. ‘Coz you’re smart{w=.25}{nw}"
     show sofia a casual tlsmile2
     with Dissolve(.25)
     so "Because there's nothing there in the first place."

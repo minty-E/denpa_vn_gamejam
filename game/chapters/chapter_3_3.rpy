@@ -11,7 +11,7 @@ label chapter_3_3:
 
     show sharlene a2 bracing at loc(400) with dissolve
 
-    sh "Holy fuck.{w}"
+    sh "Holy fuck."
     show sofia a casual silook at loc(-400) with Dissolve(1)
     extend " I feel like my eye's going to bulge out of my skull from how itchy it feels."
     show sofia a casual neutral1 at loc(-350) with easeinright
@@ -24,10 +24,12 @@ label chapter_3_3:
     no "Though the swollenness of her eye felt unnatural. It looked like it was going to leak pus at any moment."
 
     sh "Yeah. I got gunk from the fish in my eye. There's probably a contagious virus in it now."
-    sh "Nay...{w}"
+
+    show sharlene a1 proud with dissolve
+    sh "Nay..."
     show sharlene a1 proud at loc(360) with easeinleft
-    extend " that's my evil eye.{w=.5} I've been granted powers to banish evil."
     show sofia a casual disgust at loc(-400) with easeinright
+    extend " that's my evil eye.{w=.5} I've been granted powers to banish evil."
 
     sh "And if you stare into it too hard your eyes are gonna fall off."
 

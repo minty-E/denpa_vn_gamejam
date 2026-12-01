@@ -1,16 +1,15 @@
 default textbox_style = "irl"
 default game_time = "day"
 
+default persistent.mm = 1
 
 init python:
     renpy.add_layer("mmo", above="master")
 
 default md = "{font=assets/fonts/ARIALN.ttf}—{/font}"
 default kw = "{font=assets/fonts/ARIALN.ttf}~{/font}"
-
 default br1 = '[{space=3}'
 default br2 = '{space=3}]'
-
 
 define config.default_textshader = "typewriter"
 

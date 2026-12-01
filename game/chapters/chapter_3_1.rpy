@@ -1,4 +1,5 @@
 label chapter_3_1:
+    $ game_time = "night"
     scene bg JP RESTAURANT
     with Dissolve(2)
 

@@ -105,13 +105,26 @@ screen say(who, what):
                     add Frame("gui/UI-TEST-OVERWORLD(DAY).png")
                 if game_time == "night":
                     add Frame("gui/UI-TEST-OVERWORLD(NIGHT).png")
+        else:
+            if who == "Console":
+                add '/gui/UI-TEST-CLEAN(CONSOLE).png':
+                    xoffset -30
+                    yoffset -86
+                    xzoom 0.31
+                    yzoom 0.33
+            else:
+                add '/gui/UI-TEST-CLEAN.png':
+                    xoffset -30
+                    yoffset -86
+                    xzoom 0.31
+                    yzoom 0.33
+
 
     window:
         id "window"
         if textbox_style == "irl":
             background None
         else:
-            background Frame(Image("gui/textbox.png"), 0, 0, tile=False)
 
             xsize 900
             ysize 250
@@ -124,11 +137,16 @@ screen say(who, what):
         text what id "what":
             if textbox_style == "mmo":
                     ypos -30
-                    xmaximum 800
+                    xmaximum 850
             else:
-                    style_prefix "say"
-                    ypos 15
-                    xmaximum 1000
+                    if who is not None:
+                        style_prefix "say"
+                        ypos 20
+                        xmaximum 1000
+                    else:
+                        style_prefix "say"
+                        ypos 20
+                        xmaximum 980
 
             xfill True
 
@@ -137,14 +155,13 @@ screen say(who, what):
         window:
             id "namebox"
             style "namebox"
-
             if textbox_style == "mmo":
                 xsize 900
                 ysize 100
                 xpos 62
                 ypos 0.48
                 padding (25, 20, 15, 10)
-                background Frame(Image("gui/namebox.png"), 0, 0, tile=False)
+                background None
             else:
                 xpos 40
                 ypos 515
@@ -159,9 +176,9 @@ screen say(who, what):
                     outlines [(4, "#7054d1", 0, 0)]
                     ypos 60
                 else:
-                    at squish_text
+                    at squish2
                     size 40
-                    yoffset 12
+                    yoffset 18
                     font "assets/fonts/ARIALN.ttf"
                     bold False
                     kerning 1.5
@@ -172,6 +189,8 @@ screen say(who, what):
         add SideImage() xalign 0.0 yalign 1.0
     use quick_menu()
 
+transform squish2:
+    yzoom 0.75
 
 ## Make the namebox available for styling through the Character object.
 init python:
@@ -329,10 +348,24 @@ screen quick_menu():
                 $ q_style = "mmo_quick_button_text" if textbox_style == "mmo" else "quick_button_text"
 
                 button action Preference("auto-forward", "toggle"):
-                    text _("AUTO") style q_style at (None if textbox_style == "mmo" else squish_text)
+                    if not _preferences.afm_enable:
+                        text _("AUTO") style q_style at (None if textbox_style == "mmo" else squish_text)
+                    else:
+                        text _("AUTO"):
+                            style q_style
+                            idle_color "#fff"
+                            at (None if textbox_style == "mmo" else squish_text)
             
                 button action Skip() alternate Skip(fast=True, confirm=True):
                     text _("SKIP") style q_style at (None if textbox_style == "mmo" else squish_text)
+                ### SHOW SKIP BUTTON HIGHLIGHTED
+                #    if not _preferences.skip_enable:
+                #        text _("SKIP") style q_style at (None if textbox_style == "mmo" else squish_text)
+                #    else:
+                #        text _("SKIP"):
+                #            style q_style
+                #            idle_color "#fff"
+                #            at (None if textbox_style == "mmo" else squish_text)
             
                 button action QuickSave():
                     text _("Q.SAVE") style q_style at (None if textbox_style == "mmo" else squish_text)
@@ -394,39 +427,40 @@ style mmo_quick_button_text is quick_button_text:
 screen navigation():
 
     fixed:
-        
+        vbox:
+            style_prefix "navigation"
 
-        if renpy.get_screen("game_menu"):
-            vbox:
-                style_prefix "navigation"
+            xpos gui.navigation_xpos
+            yalign 0.5
 
-                xpos gui.navigation_xpos
-                yalign 0.5
+            spacing gui.navigation_spacing
 
-                spacing gui.navigation_spacing
+            if not main_menu:
+
+                textbutton _("Main Menu") action MainMenu(confirm=False)
 
                 textbutton _("History") action ShowMenu("history")
 
                 textbutton _("Save") action ShowMenu("save")
 
-                textbutton _("Load") action ShowMenu("load")
+            textbutton _("Load") action ShowMenu("load")
 
-                textbutton _("Preferences") action ShowMenu("preferences")
+            textbutton _("Preferences") action ShowMenu("preferences")
 
-                if _in_replay:
+            if _in_replay:
 
-                    textbutton _("End Replay") action EndReplay(confirm=True)
+                textbutton _("End Replay") action EndReplay(confirm=True)
 
-                if renpy.variant("pc") or (renpy.variant("web") and not renpy.variant("mobile")):
+            # if renpy.variant("pc") or (renpy.variant("web") and not renpy.variant("mobile")):
 
-                    ## Help isn't necessary or relevant to mobile devices.
-                    textbutton _("Help") action ShowMenu("help")
+                ## Help isn't necessary or relevant to mobile devices.
+            #    textbutton _("Help") action ShowMenu("help")
 
-                if renpy.variant("pc"):
+            if renpy.variant("pc"):
 
-                    ## The quit button is banned on iOS and unnecessary on Android and
-                    ## Web.
-                    textbutton _("Quit") action Quit(confirm=not main_menu)
+                ## The quit button is banned on iOS and unnecessary on Android and
+                ## Web.
+                textbutton _("Quit") action Quit(confirm=not main_menu)
 
 style navigation_text is gui_label_text
 
@@ -449,22 +483,32 @@ style navigation_button_text:
 ## https://www.renpy.org/doc/html/screen_special.html#main-menu
 
 screen main_menu():
-
     ## This ensures that any other menu screen is replaced.
     zorder 0
     tag menu
 
-    add gui.main_menu_background
+    if persistent.mm==1:
+        add "assets/menu/main_menu/1.png"
+        imagemap:
+            ground "assets/menu/main_menu/1-BUTTONS.png"
+            hover "assets/menu/main_menu/1-BUTTONS-SELECTED.png"
 
-    imagemap:
-        ground "assets/menu/main_menu/main menu buttons.png"
-        hover "assets/menu/main_menu/main menu buttons selected.png"
+            hotspot (440, 350, 144, 38) action Start()
+            hotspot (440, 420, 144, 38) action ShowMenu("load")
+            hotspot (440, 491, 144, 38) action ShowMenu("preferences")
+            hotspot (440, 561, 144, 38) action Notify("Not Available for the Demo")
+            hotspot (440, 631, 144, 38) action Quit()
+    elif persistent.mm==2:
+        add "assets/menu/main_menu/main menu 1.png"
+        imagemap:
+            ground "assets/menu/main_menu/main menu buttons 1.png"
+            hover "assets/menu/main_menu/main menu buttons selected 1.png"
 
-        hotspot (440, 350, 144, 38) action Start()
-        hotspot (440, 420, 144, 38) action ShowMenu("load")
-        hotspot (440, 491, 144, 38) action ShowMenu("preferences")
-        hotspot (440, 561, 144, 38) action Notify("Extra Thingy")
-        hotspot (440, 631, 144, 38) action Quit()
+            hotspot (440, 350, 144, 38) action Start()
+            hotspot (440, 420, 144, 38) action ShowMenu("load")
+            hotspot (440, 491, 144, 38) action ShowMenu("preferences")
+            hotspot (440, 561, 144, 38) action Notify("Not Available for the Demo")
+            hotspot (440, 631, 144, 38) action Quit()
 
     ## This empty frame darkens the main menu.
     # frame:
@@ -472,7 +516,7 @@ screen main_menu():
 
     ## The use statement includes another screen inside this one. The actual
     ## contents of the main menu are in the navigation screen.
-    use navigation
+    # use navigation
 
     # if gui.show_name:
 
@@ -535,9 +579,11 @@ screen game_menu(title, scroll=None, yinitial=0.0, spacing=0):
     style_prefix "game_menu"
 
     if main_menu:
-        add gui.main_menu_background
+        add "gui/main_menus_bg.png":
+            zoom 0.75
     else:
-        add gui.game_menu_background
+        add gui.game_menu_background:
+            zoom 0.35
 
     frame:
         style "game_menu_outer_frame"
@@ -712,8 +758,10 @@ style about_label_text:
 screen save():
 
     tag menu
-
     use file_slots(_("Save"))
+
+
+image solid_bg = Solid("#090035af")
 
 
 screen load():

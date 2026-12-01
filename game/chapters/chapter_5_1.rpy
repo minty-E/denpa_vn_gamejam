@@ -4,6 +4,8 @@ label chapter_5_1:
 
     nvl clear
 
+    play audio "assets/audio/long ambient track with jumpscares.mp3" fadein 2 loop 
+
     shn "Everyone's feelings always feel so much stronger when we share in our joys and our sorrows... ♪"
 
     show sharlene b now_uniform b_clsmile with Dissolve(1.5)
@@ -28,7 +30,7 @@ label chapter_5_1:
 
     shn "This looks even worse than my drawings from last year... Ahahaha."
 
-    n "I instinctively put my thumb on the crayon of Sofia's face{w}"
+    n "I instinctively put my thumb on the crayon of Sofia's face"
 
     show CG_sketch_2 with Dissolve(1)
 
@@ -49,13 +51,13 @@ label chapter_5_1:
 
     nvl clear
 
-    n "I swear the more I stood in the comfort room the more I could smell faint sewage, maybe shit and piss.{w}"
+    n "I swear the more I stood in the comfort room the more I could smell faint sewage, maybe shit and piss."
 
     show sharlene a1 shade now_uniform smile
 
-    extend " Man, if only I saw the last girl that was in here. I could probably make some shitty rumors about her and have her see how it feels, haha.{w}"
+    extend " Man, if only I saw the last girl that was in here. I could probably make some shitty rumors about her and have her see how it feels, haha. "
     show sharlene a1 now_uniform disgusted
-    extend "That's disgusting, that people can just live like that. Spreading rumors and having bad sanitary habits.{w}"
+    extend "That's disgusting, that people can just live like that. Spreading rumors and having bad sanitary habits."
     show sharlene a1 now_uniform sad with Dissolve(1)
     extend "I finished drawing shokoichan, and that was now the pictogram for the curse that was gonna befall this entire shitty, shitty school, and then the siokoy's gonna come and eat up everyone's dreams."
 
@@ -67,9 +69,13 @@ label chapter_5_1:
 
     shn "No matter how tall the wall, I'm definitely crossin' over it..."
 
+    stop audio fadeout 5
+
     nvl clear
 
     scene black with Dissolve(3)
+
+    play music "assets/audio/soupsoup1.mp3" fadein 5 loop
 
     n "I closed my eyes shut, real tight, and I imagined a flood washing over the school. The siokoy swam in the waters and gobbled everyone's heads up, and eventually the entire flood turned transparent red."
 
@@ -79,6 +85,8 @@ label chapter_5_1:
     n "Even though that should've been a happy thing to think, I couldn't really feel happy about it at all."
 
     nvl clear
+
+    stop music fadeout 3
 
     scene black with Dissolve(3)
     with Pause(1.5)

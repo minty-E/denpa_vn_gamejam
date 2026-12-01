@@ -7,7 +7,7 @@ label chapter_4_2:
 
     sofiam "u need to stop wasting my revives"
 
-    show shokoi despair sweat at mmo_loc(0)
+    show shokoi despair sweat at mmo_lock(0)
     with Dissolve(1)
 
     shoko "nooooooooo i cant help it some of dese guys are so hard TT__TT"
@@ -36,7 +36,7 @@ label chapter_4_2:
         yoffset 150
         xoffset 0
         zoom 0.5
-    show shokoi surp at mmo_loc(100, 280, zom=0.28)
+    show shokoi surp at mmo_lock(100, 280, zom=0.28)
     with Dissolve(1)
     with Pause(.5)
     show sofmg neutral at mmo_loc(550, -50, zom=0.5)
@@ -57,7 +57,7 @@ label chapter_4_2:
         yoffset 240
         xoffset -200
         zoom 0.75
-    show shokoi dot at mmo_loc(100, 280, zom=0.28)
+    show shokoi dot at mmo_lock(100, 280, zom=0.28)
     show sofmg neutral at mmo_loc(550, -50, zom=0.5)
     with Fade(0, 1, 1.5, color="#fff")
     show spiderlily:
@@ -76,7 +76,7 @@ label chapter_4_2:
 
     shoko "i guess im juzt bad at playing today -_-"
 
-    show shokoi rage at mmo_loc(60, 280, zom=0.28) with easeinleft
+    show shokoi rage at mmo_lock(60, 280, zom=0.28) with easeinleft
 
     shoko "ill show youuuu!!!"
 
@@ -95,7 +95,7 @@ label chapter_4_2:
     hide sofmg with Dissolve(1.5)
     with Pause(1.5)
 
-    show shokoi smug at mmo_loc(120, -80, zom=0.6) with moveinleft
+    show shokoi smug at mmo_lock(120, 10, zom=0.5) with moveinleft
 
     shoko "im gunna defeat them aaaall ^_^"
 
@@ -107,7 +107,7 @@ label chapter_4_2:
 
     mmo_console "[[12:21:00PM] 5 enemies left..."
 
-    show shokoi lol at mmo_loc(0) with moveinbottom
+    show shokoi lol at mmo_lock(0) with moveinbottom
 
     shoko "my ults ready!!!"
 
@@ -127,8 +127,9 @@ label chapter_4_2:
 
     mmo_console "[[12:21:09PM] Returning to World Hub in 20..."
 
-    show shokoi smile at mmo_loc(0) 
-    show sofmg silook at mmo_loc(550) 
+    show shokoi smile at mmo_lock(0) with ComposeTransition(dissolve, after=easeinright)
+    show sofmg silook at mmo_loc(550) with ComposeTransition(dissolve, after=easeinleft)
+    
 
     shoko "otsukare sama ( ` ∇ ´ )"
 
@@ -147,7 +148,9 @@ label chapter_4_2:
 
     $ textbox_style = "irl"
 
-    scene black with Dissolve(2)
+    stop music fadeout 8
+
+    scene black with ComposeTransition(Dissolve(2),before=Pixellate(2, 15),after=Pixellate(2, 15))
     with Pause(3)
 
     return

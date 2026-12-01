@@ -1,5 +1,7 @@
 label chapter_4_1:
 
+    play music "assets/audio/normalcy.mp3" loop fadein 5
+
     image intro = Text("{font=assets/fonts/Jersey20.ttf}{size=350}{space=80}DAY 1{/size}{/font}{size=150}\n{font=assets/fonts/ARIALN.ttf}ALGOR{space=180}MORTIS")
     show intro at center
     with Dissolve(3)
@@ -7,9 +9,9 @@ label chapter_4_1:
     hide intro with Dissolve(2)
 
     scene bg MMO VILLAGE
-    with Dissolve(1.5)
+    with ComposeTransition(Dissolve(2),before=Pixellate(2, 15),after=Pixellate(2, 15))
 
-    show shokoi neutral at mmo_loc(0)
+    show shokoi neutral at mmo_lock(0)
     show sofmg neutral at mmo_loc(550)
     with Dissolve(0.5)
 

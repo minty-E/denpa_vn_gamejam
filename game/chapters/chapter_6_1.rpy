@@ -1,4 +1,5 @@
 label chapter_6_1:
+    $ game_time = "day"
     scene bg HALLWAY
     with Dissolve(3)
 

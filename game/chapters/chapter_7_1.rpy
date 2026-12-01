@@ -1,4 +1,6 @@
 label chapter_7_1:
+
+    play music "assets/audio/signal pelting.mp3" loop fadein 5
     scene bg BATHROOM
     with Dissolve(3)
 
@@ -213,7 +215,11 @@ label chapter_7_1:
 
     shn "You really are."
 
+    stop music fadeout 8
+
     scene black
     with Fade(2, 5, 2)
+
+    $ persistent.mm=2
 
     return

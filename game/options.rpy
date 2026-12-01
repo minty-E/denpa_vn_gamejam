@@ -15,13 +15,17 @@ transform squish_text:
 ##
 ## The _() surrounding the string marks it as eligible for translation.
 
-define config.name = _("denpa_vn_gamejam")
+define config.name = _("Saltwater Cache")
 
 
 ## Determines if the title given above is shown on the main menu screen. Set
 ## this to False to hide the title.
 
 define gui.show_name = True
+
+## Used when switching between NVL and ADV modes.
+define config.adv_nvl_transition = dissolve
+define config.nvl_adv_transition = dissolve
 
 
 ## The version of the game.
@@ -40,7 +44,7 @@ define gui.about = _p("""
 ## distribution. This must be ASCII-only, and must not contain spaces, colons,
 ## or semicolons.
 
-define build.name = "denpa_vn_gamejam"
+define build.name = "Saltwater Cache"
 
 
 ## Sounds and music ############################################################
@@ -109,14 +113,13 @@ define config.end_game_transition = None
 ## After the game has started, this can be changed with the "window show",
 ## "window hide", and "window auto" statements.
 
-define config.window = "auto"
+define config.window = "hide"
 
 
 ## Transitions used to show and hide the dialogue window
 
-define config.window_show_transition = Dissolve(.2)
-define config.window_hide_transition = Dissolve(.2)
-
+define config.window_show_transition = Dissolve(.5)
+define config.window_hide_transition = Dissolve(.5)
 
 ## Preference defaults #########################################################
 

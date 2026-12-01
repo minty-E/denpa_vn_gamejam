@@ -47,7 +47,7 @@ label chapter_3_2:
     show sofia b casual smile at loc(-500)
     with easeinright
     show mom mad at loc(400) with Dissolve(1.5)
-    som "You―{w}"
+    som "You―{w=.5}{nw}"
     show sharlene b b_sad at loc(200)
     show sofia b casual neutral at loc(-500)
     with dissolve
@@ -66,7 +66,7 @@ label chapter_3_2:
     show sharlene b_complain with dissolve
     sh "You―"
 
-    no "I saw Sharlene doing that habit where she'd chew on the inside of her mouth. It always made her look like a bloated fish of sorts.{w}"
+    no "I saw Sharlene doing that habit where she'd chew on the inside of her mouth. It always made her look like a bloated fish of sorts."
     hide sharlene with moveoutleft
     extend " She sinks away from the conversation and springs up abruptly from her seat. None of the adults react. They're used to her stupid outbursts."
 
