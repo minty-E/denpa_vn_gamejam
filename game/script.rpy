@@ -5,6 +5,7 @@ default persistent.mm = 1
 
 init python:
     renpy.add_layer("mmo", above="master")
+    renpy.add_layer("fx_transition", above="screens")
 
 default md = "{font=assets/fonts/ARIALN.ttf}—{/font}"
 default kw = "{font=assets/fonts/ARIALN.ttf}~{/font}"

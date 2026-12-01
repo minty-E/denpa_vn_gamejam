@@ -150,8 +150,15 @@ label chapter_1_5:
 
     n "I get wrestled away from the sequence. My wish is granted but whoever it is that grabbed me, I wanted dead.{w} I wanted them dead so bad.{w=1} The rotten fish on the ground is smiling at me.{w=1} It didn’t actually stop smiling.{w=1.5} She tells me something."
 
+  
     show layer master at fx_wave(0.70, 2.5)
-    show fx_noise at fx_static_in(1.1)
-    $ renpy.pause(1.5, hard=True)
+    show fx_noise onlayer fx_transition at fx_static_in(2.4, 120.0)
+    extend "{w=2.4}{nw}"
+
     nvl clear
+    # $ renpy.pause(0.4, hard=True)
+    hide fx_noise onlayer fx_transition
+
+
     return
+

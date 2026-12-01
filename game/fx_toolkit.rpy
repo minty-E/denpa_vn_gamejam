@@ -53,6 +53,15 @@ init python:
             gl_FragColor = vec4(vec3(clamp(lv_lum, 0.0, 1.0)) * lv_a, lv_a);
         """)
 
+transform fx_static_transition(target=0.6, dur=0.9, lines=120.0):
+    mesh True
+    shader "vn.static"
+    u_static_lines lines
+    u_static_amount 0.0
+    linear dur u_static_amount target
+    block:
+        pause 0
+        repeat
 
 transform fx_wave(amount=0.6, depth=1.0, freq=1.15, speed=0.85, margin=0.94):
     mesh True

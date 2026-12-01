@@ -82,8 +82,6 @@ label chapter_5_1:
 
     call imagination_cg
 
-    n "Even though that should've been a happy thing to think, I couldn't really feel happy about it at all."
-
     nvl clear
 
     stop music fadeout 3
