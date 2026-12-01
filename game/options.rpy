@@ -44,7 +44,7 @@ define gui.about = _p("""
 ## distribution. This must be ASCII-only, and must not contain spaces, colons,
 ## or semicolons.
 
-define build.name = "Saltwater Cache"
+define build.name = "Saltwater_Cache"
 
 
 ## Sounds and music ############################################################
