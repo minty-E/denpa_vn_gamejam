@@ -19,6 +19,9 @@ label chapter_1_1:
     $ flash(hits=2)
     n "{i}Snap! Snap!{/i}"
 
+    show sofia b casual neutral:
+        matrixcolor BrightnessMatrix(-0.15)
+
     show classA casual frown at loc(-320) with dissolve
     cla "Would it kill them to stop taking photos?"
 

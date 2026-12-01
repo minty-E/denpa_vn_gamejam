@@ -54,7 +54,9 @@ label chapter_2_1:
 
     n "her two front baby teeth bashed in, completely mangling her face even further. Sharlene didn't care for these things back then. She only laughed harder. She asked me if she looked terrible. The words that creak out of Sofia's throat are so strange I don't even register them as mine."
 
-    son "You look... fine!"
+    son "You look...{w=1} fine!"
+
+    ssh "..."
 
     nvl clear
 

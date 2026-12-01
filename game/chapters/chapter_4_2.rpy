@@ -142,7 +142,7 @@ label chapter_4_2:
 
     sofiam "k"
 
-    hide sofmg
+    hide sofmg with log_out
 
     mmo_console "[[12:21:12PM] sofiamagandz30 has left your party."
 

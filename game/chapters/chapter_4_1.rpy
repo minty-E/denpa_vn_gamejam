@@ -21,7 +21,7 @@ label chapter_4_1:
 
     shoko "idiot that falls asleep on her desk XD"
 
-    hide sofmg
+    hide sofmg with log_out
 
     mmo_console "[[10:12:04PM] sofiamagandz30 disconnected from your party."
 
@@ -50,7 +50,7 @@ label chapter_4_1:
 
     mmo_console "[[10:12:06PM] sofiamagandz30 accepted your party request."
 
-    mmo_console "[[10:12:06PM] shokoichan requested to move to area Crystal Dungeon. [[Server: MIDNIGHT] Yes No"
+    mmo_console "[[10:12:06PM] shokoichan requested to move to area Crystal Dungeon. [[Server: MIDNIGHT] Yes / No"
 
     show sofmg pout
 

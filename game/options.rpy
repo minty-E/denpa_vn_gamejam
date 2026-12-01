@@ -44,7 +44,7 @@ define gui.about = _p("""
 ## distribution. This must be ASCII-only, and must not contain spaces, colons,
 ## or semicolons.
 
-define build.name = "Saltwater Cache"
+define build.name = "Saltwater_Cache"
 
 
 ## Sounds and music ############################################################
@@ -157,6 +157,7 @@ define config.save_directory = "denpa_vn_gamejam-1790798914"
 ## The icon displayed on the taskbar or dock.
 
 define config.window_icon = "gui/window_icon.png"
+define config.window_auto_hide = [ "scene", "call screen", "menu" ]
 
 
 ## Build configuration #########################################################
